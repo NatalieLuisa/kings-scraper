@@ -1,0 +1,11 @@
+services:
+  scraper-test:
+    build: .
+    env_file:
+      - .env
+    environment:
+      - START_DATE=01/01/2023
+      - END_DATE=02/1/2023
+      - DATABASE_NAME=test.db
+    volumes:
+      - ./output/test:/app/exports
